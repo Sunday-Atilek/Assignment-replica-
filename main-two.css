@@ -51,11 +51,15 @@
 
 .mid-main{
     display: flex;
+    justify-content: space-between;
+    align-items: center;
     margin: 40px 0 46px;
     gap: 10px;
 }
 .mid-main-two{
     display: flex;
+    justify-content: space-between;
+    align-items: center;
     gap: 10px;
 
 }
@@ -83,18 +87,33 @@
     background-color: #228b22;
     margin: 0 0 286px;
     padding: 50px 112px 12px;
+    margin-top: 200px;
 }
 .flex-section{
     display: flex;
+    justify-content: space-between;
+    align-items: center;
     gap: 20px;
     padding: 50px 0 50px 16px;
 }
 .section-head{
-     font-size: 35px;
+    font-size: 35px;
     color: #ffff;
-    font-weight: 300;
+    font-weight: bold;
     margin: 0 0 30px;
 }
 .one, .two, .three, .four{
-    border: 1px solid white;
+    border-top: 1px solid white;
+    padding: 5 0px 0 50px 16px;
+    width: 267.5px;
+    height: 227.81px;
+}
+.sect-one{
+    font-size: 40px;
+    margin: 0 0 30px;
+    color: #ffff;
+}
+.sect-one-p{
+    font-size: 20px;
+    color: #ffff;
 }
